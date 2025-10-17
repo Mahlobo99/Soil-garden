@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Guide to Saving Water in Farming</title>
+  <link rel="stylesheet" href="waterAdvisor.css" />
+  <link rel="stylesheet" href="cropAdvisor - copy.css" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f6f8fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .advisor-box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      width: 320px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      text-align: left;
+    }
+
+    select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 10px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    .output {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="advisor-box">
+    <h1>💧 Your Guide to Saving Water in Farming</h1>
+    <p>Choose a topic and language to get practical advice:</p>
+
+    <label for="language">Choose a language:</label>
+    <select id="language">
+      <option value="english">English</option>
+      <option value="setswana">Setswana</option>
+      <option value="zulu">isiZulu</option>
+      <option value="sepedi">Sepedi</option>
+    </select>
+
+    <label for="topic">Choose a topic:</label>
+    <select id="topic">
+      <option value="">-- Select --</option>
+      <option value="drip">Drip Irrigation</option>
+      <option value="mulch">Mulching</option>
+      <option value="timing">Irrigation Timing</option>
+      <option value="rainwater">Rainwater Harvesting</option>
+      <option value="soil">Soil Moisture Management</option>
+    </select>
+
+    <button id="askBtn">💡 Show Tip</button>
+    <button onclick="printAdvice()">🖨️ Print Advice</button>
+
+    <div id="response" class="output">Select a topic and language to get advice.</div>
+  </div>
+
+  <script src="cropAdvisor - Copy.js"></script>
+</body>
+</html>
